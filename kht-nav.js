@@ -8,7 +8,7 @@
     : 'hub';
 
   var items = [
-    { id: 'hub', label: 'Kiến Học Tập', short: 'Tổng quan', icon: '🐜', href: '/' },
+    { id: 'hub', label: 'Kiến Học Tập', short: 'Tổng quan', icon: '🐜', href: '/kien-hoc-tap/' },
     { id: 'zh', label: 'Tiếng Trung', short: 'Trung', icon: '🇨🇳', href: '/kien-hoc-hanyu/' },
     { id: 'en', label: 'Tiếng Anh', short: 'Anh', icon: '🇬🇧', href: '/kien-hoc-english/' },
     { id: 'fr', label: 'Tiếng Pháp', short: 'Pháp', icon: '🇫🇷', href: '/kien-hoc-french/' }
